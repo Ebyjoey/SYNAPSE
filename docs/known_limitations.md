@@ -1,0 +1,11 @@
+# Known limitations
+- Claude integration was tested only with a stubbed SDK; it has not been run against the live API.
+- LLM-only and full-hybrid evaluation have not been run.
+- Published retrieval metrics use the TF-IDF fallback; the MiniLM path and its similarity floor have not been measured.
+- Docker images and the CI workflow have not been run by the authors yet.
+- Synthetic data; results do not transfer to real fraud.
+- PPO assumes a fresh budget when recommending on a single case.
+- Single API instance: WebSocket hub, login throttle and jobs are in memory.
+- No token revocation, password reset, email verification or file attachments.
+- Policy edits are written inside the container and are lost on rebuild.
+- Frontend ships as one bundle (about 270 kB gzipped).
