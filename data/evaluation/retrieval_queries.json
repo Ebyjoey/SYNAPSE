@@ -1,0 +1,17 @@
+[
+ {"q": "What risk score counts as HIGH?", "source": "transaction_monitoring"},
+ {"q": "How quickly must a high priority case be completed?", "source": "transaction_monitoring"},
+ {"q": "What information must each decision record?", "source": "transaction_monitoring"},
+ {"q": "Many purchases within one hour from one customer", "source": "unusual_patterns"},
+ {"q": "Customer appears in two distant cities too quickly", "source": "unusual_patterns"},
+ {"q": "Is a very large amount alone proof of fraud?", "source": "unusual_patterns"},
+ {"q": "How should we contact the customer to confirm a payment?", "source": "customer_verification"},
+ {"q": "The customer denies making the transaction", "source": "customer_verification"},
+ {"q": "Is verification needed just because the device is new?", "source": "customer_verification"},
+ {"q": "What evidence should an investigator gather?", "source": "fraud_investigation"},
+ {"q": "Signs that an account has been taken over", "source": "fraud_investigation"},
+ {"q": "Is a model score by itself evidence of wrongdoing?", "source": "fraud_investigation"},
+ {"q": "When is escalation to a reviewer mandatory?", "source": "escalation_guidelines"},
+ {"q": "Can the analyst approve their own case?", "source": "escalation_guidelines"},
+ {"q": "Does the system actually block bank accounts?", "source": "escalation_guidelines"}
+]

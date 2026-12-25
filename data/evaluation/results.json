@@ -1,0 +1,68 @@
+{
+  "test_rows": 2509,
+  "test_fraud": 113,
+  "approaches": [
+    {
+      "name": "ML only",
+      "status": "ok",
+      "note": "threshold 26 chosen on validation split",
+      "n": 2509,
+      "precision": 0.8039,
+      "recall": 0.7257,
+      "f1": 0.7628,
+      "roc_auc": 0.9134,
+      "false_positive_rate": 0.0083,
+      "false_negative_rate": 0.2743,
+      "avg_investigation_cost": 0.0407,
+      "confusion": {
+        "tn": 2376,
+        "fp": 20,
+        "fn": 31,
+        "tp": 82
+      }
+    },
+    {
+      "name": "ML + RL + rules (no LLM)",
+      "status": "ok",
+      "note": "ROC-AUC is the ML score",
+      "n": 2509,
+      "precision": 0.4919,
+      "recall": 0.8053,
+      "f1": 0.6107,
+      "roc_auc": 0.9134,
+      "false_positive_rate": 0.0392,
+      "false_negative_rate": 0.1947,
+      "avg_investigation_cost": 0.1319,
+      "confusion": {
+        "tn": 2302,
+        "fp": 94,
+        "fn": 22,
+        "tp": 91
+      }
+    },
+    {
+      "name": "LLM investigation (Claude)",
+      "status": "not_run",
+      "note": "Needs ANTHROPIC_API_KEY"
+    },
+    {
+      "name": "Hybrid ML + LLM + RL",
+      "status": "not_run",
+      "note": "Needs ANTHROPIC_API_KEY"
+    }
+  ],
+  "rl_mean_episode_reward": 66.01,
+  "retrieval": {
+    "backend": "tfidf-lsa-fallback",
+    "queries": 15,
+    "k": 3,
+    "hit_at_1": 0.8,
+    "hit_at_k": 1.0,
+    "mrr": 0.8889,
+    "precision_at_k": 0.5556
+  },
+  "faithfulness": {
+    "status": "not_run",
+    "note": "Needs ANTHROPIC_API_KEY. Mock template output is not scored."
+  }
+}
