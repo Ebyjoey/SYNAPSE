@@ -1,0 +1,19 @@
+{
+  "threshold": 26.0,
+  "seed": 42,
+  "features": [
+    "amount_log",
+    "amount_z",
+    "amount_ratio",
+    "count_1h",
+    "count_24h",
+    "sum_24h_ratio",
+    "km_from_prev",
+    "speed_kmh",
+    "km_from_home",
+    "is_night",
+    "new_device",
+    "new_category"
+  ],
+  "train_rows": 7529
+}
